@@ -1,13 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 283" role="img" aria-labelledby="diagram-title diagram-desc" lang="fi">
-<title id="diagram-title">Kaksi reittiä tiedon ja huomion nelikentässä</title>
-<desc id="diagram-desc">Mukin reitti alkaa tummasta vasemmasta alakulmasta ja kaartuu ylös oikealle. Varpaiden reitti nousee oikealla suoraan ylös. Vieressä katkoviiva osoittaa alas, kun huomio siirtyy muualle.</desc>
-<defs><linearGradient id="field" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#090d13"/><stop offset=".55" stop-color="#22323b"/><stop offset="1" stop-color="#3e5652"/></linearGradient><marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#ffd58b"/></marker><marker id="mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#a1efd3"/></marker></defs>
-<rect x="18" y="36" width="366" height="193" rx="5" fill="url(#field)" stroke="#64736d"/>
-<path d="M110 36V229 M201 36V229 M292 36V229 M18 84H384 M18 132H384 M18 181H384" fill="none" stroke="#edf4ef" stroke-opacity=".1"/>
-<g font-family="system-ui, sans-serif" font-size="16" fill="#e8efe9"><text x="18" y="23">↑ Enemmän huomiota juuri nyt</text><text x="384" y="260" text-anchor="end">Enemmän tietoa →</text></g>
-<g fill="none" stroke-width="3.5" stroke-linecap="round">
-<path d="M40 213 C46 203 40 175 66 151 S135 122 169 73" stroke="#ffd58b" marker-end="url(#gold)"/>
-<path d="M292 210 V73" stroke="#a1efd3" marker-end="url(#mint)"/>
-<path d="M304 76 V207" stroke="#a1efd3" stroke-width="2.5" stroke-dasharray="3 6" marker-end="url(#mint)"/></g>
-<circle cx="40" cy="213" r="4.5" fill="#ffd58b"/><circle cx="292" cy="210" r="4.5" fill="#a1efd3"/>
-<g font-family="system-ui, sans-serif" font-weight="600" font-size="15"><text x="35" y="59" fill="#ffd58b">Mukin piirtäminen</text><text x="372" y="59" text-anchor="end" fill="#a1efd3">Varpaiden tunteminen</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" role="img" aria-labelledby="title desc" lang="fi">
+  <title id="title">Tieto ja tiedostaminen</title>
+  <desc id="desc">Tieto kasvaa oikealle ja tiedostaminen ylöspäin. Katkoviivat jakavat tason neljään osaan. Mukiin liittyvä oivallus vie alavasemmalta yläoikealle. Varpaiden tunteminen nostaa tiedostamista samalla tiedon tasolla. Katkonuoli kuvaa huomion hiipumista.</desc>
+  <defs>
+    <marker id="axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#ebece5" stroke-width="1.8"/></marker>
+    <marker id="mug" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#ffd58b" stroke-width="2"/></marker>
+    <marker id="toes" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#a1efd3" stroke-width="2"/></marker>
+  </defs>
+  <rect width="520" height="310" rx="10" fill="#151a18"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 150H487 M272 41V260" stroke="#64746c" stroke-width="1.5" stroke-dasharray="6 9"/>
+    <g stroke="#ebece5" stroke-width="2.2" marker-end="url(#axis)">
+      <path d="M58 260V34"/><path d="M58 260H492"/>
+    </g>
+    <path d="M94 221 C120 213 113 174 157 155 S202 117 241 109 S278 88 313 73" stroke="#ffd58b" stroke-width="3.4" marker-end="url(#mug)"/>
+    <path d="M422 222V103" stroke="#a1efd3" stroke-width="3.4" marker-end="url(#toes)"/>
+    <path d="M408 105V222" stroke="#a1efd3" stroke-width="2.4" stroke-dasharray="5 7" marker-end="url(#toes)"/>
+  </g>
+  <circle cx="94" cy="221" r="4.2" fill="#ffd58b"/><circle cx="422" cy="222" r="4.2" fill="#a1efd3"/>
+  <g font-family="system-ui, sans-serif" font-size="17">
+    <g fill="#ebece5" font-weight="600"><text x="47" y="22">Tiedostaminen</text><text x="490" y="287" text-anchor="end">Tieto</text></g>
+    <text x="95" y="245" fill="#ffd58b">Mukin piirtäminen</text><text x="484" y="245" text-anchor="end" fill="#a1efd3">Varpaiden tunteminen</text>
+  </g>
+</svg>
