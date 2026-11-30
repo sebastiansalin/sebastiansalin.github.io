@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" role="img" aria-labelledby="title desc" lang="fi">
   <title id="title">Tieto ja tiedostaminen</title>
-  <desc id="desc">Tieto kasvaa oikealle ja tiedostaminen ylöspäin. Katkoviivat jakavat tason neljään osaan. Mukiin liittyvä oivallus vie alavasemmalta yläoikealle. Varpaiden tunteminen nostaa tiedostamista samalla tiedon tasolla. Katkonuoli kuvaa huomion hiipumista.</desc>
+  <desc id="desc">Tieto kasvaa oikealle ja tiedostaminen ylöspäin. Katkoviivat jakavat tason neljään osaan. Fysiikan oppiminen koulussa vie alavasemmalta yläoikealle. Varpaiden tunteminen nostaa tiedostamista samalla tiedon tasolla. Katkonuoli kuvaa huomion hiipumista.</desc>
   <defs>
     <marker id="axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#ebece5" stroke-width="1.8"/></marker>
-    <marker id="mug" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#ffd58b" stroke-width="2"/></marker>
+    <marker id="physics" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#ffd58b" stroke-width="2"/></marker>
     <marker id="toes" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m2 1 6 4-6 4" fill="none" stroke="#a1efd3" stroke-width="2"/></marker>
   </defs>
   <rect width="520" height="310" rx="10" fill="#151a18"/>
@@ -12,13 +12,13 @@
     <g stroke="#ebece5" stroke-width="2.2" marker-end="url(#axis)">
       <path d="M58 260V34"/><path d="M58 260H492"/>
     </g>
-    <path d="M94 221 C120 213 113 174 157 155 S202 117 241 109 S278 88 313 73" stroke="#ffd58b" stroke-width="3.4" marker-end="url(#mug)"/>
+    <path d="M94 221 C120 213 113 174 157 155 S202 117 241 109 S278 88 313 73" stroke="#ffd58b" stroke-width="3.4" marker-end="url(#physics)"/>
     <path d="M422 222V103" stroke="#a1efd3" stroke-width="3.4" marker-end="url(#toes)"/>
     <path d="M408 105V222" stroke="#a1efd3" stroke-width="2.4" stroke-dasharray="5 7" marker-end="url(#toes)"/>
   </g>
   <circle cx="94" cy="221" r="4.2" fill="#ffd58b"/><circle cx="422" cy="222" r="4.2" fill="#a1efd3"/>
   <g font-family="system-ui, sans-serif" font-size="17">
     <g fill="#ebece5" font-weight="600"><text x="47" y="22">Tiedostaminen</text><text x="490" y="287" text-anchor="end">Tieto</text></g>
-    <text x="95" y="245" fill="#ffd58b">Mukin piirtäminen</text><text x="484" y="245" text-anchor="end" fill="#a1efd3">Varpaiden tunteminen</text>
+    <text x="70" y="245" fill="#ffd58b">Fysiikan oppiminen koulussa</text><text x="484" y="245" text-anchor="end" fill="#a1efd3">Varpaiden tunteminen</text>
   </g>
 </svg>
