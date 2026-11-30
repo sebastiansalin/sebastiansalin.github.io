@@ -1,0 +1,32 @@
+@font-face {
+  font-family: Geist;
+  src: url('/_next/static/media/Geist_Variable-s.p.0mrjj4bg00-he.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root { color-scheme: dark; background: #111413; color: #eceee9; font: 100%/1.55 Geist, system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover, a:focus-visible, .brand span, h2 span { color: #c6eea7; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: min(1120px, 92%); margin: auto; padding: 1.1rem 0; border-bottom: 1px solid #404640; }
+.brand { font-weight: 700; text-decoration: none; font-size: 1.12rem; }
+nav { display: flex; gap: 1.1rem; }
+nav a { padding: .5rem 0; color: #c2c6c0; }
+nav a[aria-current] { text-decoration: none; font-weight: 650; color: white; }
+main { max-width: 43rem; padding: clamp(2.6rem, 7vw, 6rem) 1.25rem 5rem; margin: auto; }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.045em; line-height: 1.06; text-wrap: balance; }
+h1 { font-size: clamp(2.8rem, 8vw, 5rem); margin: .45em 0 .25em; }
+.back, .by { font: .95rem/1.5 Geist, system-ui, sans-serif; color: #b5bdb4; }
+.by { margin: 0 0 2.75rem; }
+article p:not(.by), .entries p { font: 1.2rem/1.67 Georgia, serif; color: #dbe0d8; }
+table { width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: .98rem; }
+caption { text-align: left; font-weight: 650; margin-bottom: .55rem; }
+td, th { text-align: left; padding: .8rem; border: 1px solid #4c554b; line-height: 1.4; }
+th { color: #d9ebcf; background: #202820; }
+.entries { list-style: none; margin: 3rem 0; padding: 0; }
+.entries a { display: block; border-block: 1px solid #495047; padding: 1.5rem 0; text-decoration: none; }
+.entries a:hover h2 { text-decoration: underline; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin: 0; }
+.entries p { margin: .65rem 0 0; }
+@media(max-width: 415px) { td, th { padding: .55rem .4rem; font-size: .9rem; } }
